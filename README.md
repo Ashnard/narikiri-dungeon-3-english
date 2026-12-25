@@ -1,0 +1,62 @@
+# Tales of the World: Narikiri Dungeon 3 - English translation
+
+An unofficial English patch for **Tales of the World: Narikiri Dungeon 3** (Game Boy Advance, Namco, 2005). The story, missions, town talk, legends, menus, items, artes, monsters and title screen are all in English.
+
+**Made with AI:** the translation, code and redrawn graphics are the work of Anthropic's Claude under human direction, and nobody who reads Japanese has reviewed them.
+
+**[Download](https://github.com/Ashnard/narikiri-dungeon-3-english/releases)** | [How to patch](#how-to-patch) | [Known limits](#known-limits) | [Report a problem](https://github.com/Ashnard/narikiri-dungeon-3-english/issues)
+
+## Screenshots
+
+| Japanese | English |
+|:-:|:-:|
+| ![Title screen in Japanese](docs/screenshots/title_jp.png) | ![Title screen in English](docs/screenshots/title_en.png) |
+| ![Opening scene in Japanese](docs/screenshots/story_jp.png) | ![Opening scene in English](docs/screenshots/story_en.png) |
+
+| | | |
+|:-:|:-:|:-:|
+| ![Town map](docs/screenshots/town.png) | ![Story scene in the ruins](docs/screenshots/ruins.png) | ![Raine explaining movement](docs/screenshots/tutorial.png) |
+| ![Team menu on a mission map](docs/screenshots/menu.png) | ![Battle](docs/screenshots/battle.png) | ![Costume change](docs/screenshots/costume.png) |
+
+## How to patch
+
+You need your own clean dump of the Japanese game (`B3TJ`). No ROM is included.
+
+| | Japanese game | Patched game (v1.0) |
+|---|---|---|
+| Size | 16,777,216 bytes | 16,777,216 bytes |
+| CRC32 | `1867CCEF` | `B4382CC0` |
+| SHA-1 | `263B5BA40B1E0AFBC2C23F478CC83F794846A47F` | `95A3F8DF57FC0520E2D1DDD1E3A41DAEE2B2D4CC` |
+
+1. Download the zip from the [Releases page](https://github.com/Ashnard/narikiri-dungeon-3-english/releases) and unpack it.
+2. Apply the `.bps` file to your dump with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in a browser) or [Floating IPS](https://github.com/Alcaro/Flips).
+3. Play the new `.gba` file in an emulator and start a new game. Saves from the Japanese version have not been tested, and its savestates will not work.
+
+## One small addition
+
+On 11 missions you have not cleared yet, the help line for Teams or Outfit has a short hint, such as "A Thief could help here." The original has no such hints. Nothing else about the gameplay is changed.
+
+## Known limits
+
+- Nobody has played the whole game in English in one go. The first five missions were played normally. The later missions, Druaga's Tower and the ending were run in the game with scripts that weakened enemies, moved teams and skipped some steps.
+- It was tested in the Mesen emulator only, not on real hardware.
+- Some battle names are shortened to fit, and a few obscure monster names are guesses.
+
+Found a problem? Please [open an issue](https://github.com/Ashnard/narikiri-dungeon-3-english/issues) with a screenshot and the name of the mission or menu.
+
+## Building from source
+
+You need Python 3.11 or newer, armips v0.11.0 at `tools/armips/armips.exe` and the clean dump at `rom/narikiri3.gba`.
+
+    python -X utf8 tools/check.py          # build and verify the game and the patch
+    python -X utf8 tools/test_insert.py    # run the tests
+    python -X utf8 tools/release.py 1.0    # write the release files to release/
+
+Dialogue is in `english.json`, names and terms in `glossary.md`, and technical notes in `docs/`.
+
+## Credits
+
+- **Translation and hacking:** [Ashnard](https://github.com/Ashnard)
+- **Original game:** Alfa System and Namco
+
+Tools and English text: [MIT licence](LICENSE). The game belongs to its owners. This fan project has no connection to Bandai Namco. Please do not share patched ROMs.

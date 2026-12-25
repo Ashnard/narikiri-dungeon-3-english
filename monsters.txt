@@ -1,0 +1,157 @@
+# number|line 1|line 2 (monster book, numbered as in tools/enemies.py)
+155|A demon that haunts a fabled tower.|Attacks fiercely with eight arms.
+154|The worst demon king, once sealed.|He crossed time to gain immortality.
+153|A giant killer robot. Its thick laser|leaves you nowhere to run.
+152|Harms others out of greed.|Moves quickly.
+151|Harms others out of greed.|Skilled at close range.
+150|Harms others out of greed.|Wields a dagger.
+149|A mage who serves evil.|Skilled at long-range magic.
+148|A magic expert who hates justice.|Skilled at long-range magic.
+147|A mage who turned to evil.|Skilled at long-range magic.
+146|A giant mushroom monster.|Strong, with many ways to attack.
+145|A mushroom monster.|Beware its many long-range attacks.
+144|A mushroom monster.|Small, but full of tricks.
+143|A giant mushroom monster.|Attacks with poison and odd rays.
+142|A huge monster of the cold lands.|Throws giant snowballs.
+141|An enormous caterpillar.|Rams you again and again.
+140|An enormous caterpillar.|Spits poisonous thread.
+139|An enormous caterpillar.|Rams you with its great body.
+138|A blue killer robot.|Fires machine guns from both hands.
+137|A red killer robot.|Fires machine guns from both hands.
+136|A strange pillar-like magic creature.|Attacks with green tentacles.
+135|A curious pillar-like magic creature.|Confuses foes with blue tentacles.
+134|A curious pillar-like magic creature.|Its long tentacles drain HP.
+133|A strange pillar-like magic creature.|Has many red tentacle attacks.
+132|A golem made of bronze.|High defense.
+131|A giant octopus.|Faster than it looks.
+130|An evil spirit that harms people.
+129|A slime red from drinking blood.|The most vicious of all slimes.
+128|A shrimp with big claws.
+127|A giant frog.|Jumps far better than you'd expect.
+126|A large frog.|Attacks with kicks and its tongue.
+125|A scorpion that evil|made stronger.
+124|A starfish that often lives by water.|Its needles cause weakness.
+123|A floating fish that lives near water.|Uses a spin attack.
+122|A power of the waterside. Its|tail strikes pin foes down.
+121|At home in cold places.|Attacks by blowing bubbles.
+120|A ferocious rabbit.|Attacks with powerful legs.
+119|An undead monster.|A stronger kind of skeleton.
+118|A large frog.|Its attacks can poison.
+117|A magic sword with a soul.|It thirsts for blood.
+116|A magic sword with a soul.|Some say it is the gods' favorite.
+115|A magic sword with a soul.|Beware its weakening dark blade.
+114|A magic sword with a soul.|Strikes with the force of lightning.
+113|A magic sword with a soul.|Attacks with a blade of wind.
+112|A magic sword with a soul.|Its blade holds the earth's fury.
+111|A magic sword with a soul.|Its keen blade freezes everything.
+110|A magic sword with a soul.|Slashes with a burning blade.
+109|A demon disguised as a chest.|Opening it shortens your life.
+108|A demon disguised as a chest.|Will any hope be left once it's open?
+107|A demon disguised as a chest.|Attacks with bites and magic.
+106|A male mage of light.
+105|A male mage of fire.
+104|A male mage of darkness.
+103|A male mage of wind.
+102|A male mage.|Attacks with magic.
+101|A female mage of fire.
+100|A female mage of light.
+99|A female mage of water.
+98|A female mage of earth.
+97|A female mage.|Attacks with magic.
+96|A heavy warrior of light.
+95|A heavy warrior of darkness.
+94|A heavy warrior of the elements.
+93|A heavy warrior of thunder.
+92|A heavy warrior. The armor covering|this fighter is stained with blood.
+91|A swordsman of earth.
+90|A swordsman of fire.
+89|A swordsman of water.
+88|A swordsman of wind.
+87|A master of the sword|who turned to evil.
+86|A martial artist of darkness.|Wanders in search of strong foes.
+85|A martial artist of fire.
+84|A martial artist of light.
+83|A martial artist of thunder.
+82|A martial artist.|Fights with the whole body.
+81|An archer of light.|Has perfect aim.
+80|An archer of thunder.
+79|An archer of water.
+78|An archer of wind.
+77|An archer.|Takes aim from far away.
+76|An undead monster.|Its attacks can freeze.
+75|An undead monster.|Walks slowly but attacks quickly.
+74|An undead monster.|Able to regenerate.
+73|The strongest sea beast.|Jumps and spins its legs to attack.
+72|A shrimp that shrugs off the cold.|Leaps at foes who come near.
+71|Lives mainly near water.|Attacks with its tail.
+70|A rabbit gone wild.|Attacks with its strong legs.
+69|A dark fiend from another dimension.
+68|An undead monster.|The highest rank of skeleton.
+67|An undead monster.|Tough in close combat.
+66|A floating creature.|Moves fast and slashes its foes.
+65|A floating creature.|Beware its dash attack.
+64|A floating creature.|Beware its charging attack.
+63|The greatest of the winged dragons.|Has astonishing destructive power.
+62|A winged dragon that|outranks the wyverns.
+61|A winged dragon.|Attacks with fire breath and magic.
+60|The guard dog of hell.|Resists fire.
+59|A starving wolf.|Skilled at dash attacks.
+58|A wild dog.|Pounces as soon as it spots prey.
+57|A ghostly flame.|Highly intelligent and resists magic.
+56|A wandering soul.|Attacks people out of resentment.
+55|A stronger kind of Tallman.
+54|A fiend in human form.|Has a powerful laser attack.
+53|A starfish that often lives by water.|Beats foes with a variety of attacks.
+52|A starfish that often lives by water.|Attacks skillfully with its limbs.
+51|A scorpion with a sharp stinger.|Its shots cause weakness.
+50|Known for its hard shell and|one mighty blow of its stinger.
+49|A monster that ignores the cold.
+48|A monster that rampages blindly.
+47|A sea slug that has tasted blood.|Its abilities have grown.
+46|A large slug.|Usually prefers the waterside.
+45|An ogre poisoned by evil power.|Even more savage than before.
+44|A man-eating demon.|Its mighty arms are a real threat.
+43|A fiend hostile to humans.|Its mighty arms are a real threat.
+42|Half woman, half snake.|Its tail strikes hard.
+41|Beware its freezing glare.
+40|A kind of magic creature.|Highly intelligent and resists magic.
+39|A kind of magic creature.|Has a variety of attacks.
+38|A knight's grudge given form.|Strong in close combat.
+37|A kind of slime with high defense.
+36|A creature like living jelly.|Attacks by spitting fluid.
+35|A large insect.|Has high attack power.
+34|A large insect.|Resists heat.
+33|A large insect.|Attacks by clamping its legs shut.
+32|A hawk that usually lives on plains.|The fiercest of all hawks.
+31|A hawk that usually lives in forests.|Hunts its prey with sharp talons.
+30|A hawk that usually lives on cliffs.|Attacks by circling before your eyes.
+29|A highly intelligent bird fiend.|Attacks by throwing feathers.
+28|A highly intelligent bird fiend.|Attacks with magic and feathers.
+27|A highly intelligent bird fiend.|Attacks with magic.
+26|A golem made of mythril.|High defense.
+25|A golem made of steel.|High defense.
+24|Lives in fields and mountains.|Its horned charge is a real danger.
+23|A ferocious giant beast.|Charges with its long horns.
+22|An evil spirit bent on destruction.|Attacks with a hammer.
+21|An enormous spider.|Its attacks can cause weakness.
+20|An enormous spider.|Its attacks can poison.
+19|An enormous spider.|Its rapid attacks are a real threat.
+18|A giant frog.|Strikes rapidly with its tongue.
+17|A large moth that withstands fire.|Attacks foes in a straight line.
+16|A meat-eating moth.|Attacks under cover of darkness.
+15|A very rare floating fish.|Beware its spin attack.
+14|A very rare floating fish.|Has a fierce spin attack.
+13|A bird of the bitter cold.|Its chill can withstand any heat.
+12|A bird from countless legends.|Its wounds heal in an instant.
+11|A blazing bird wreathed in flame.|Has a powerful charge.
+10|An undead shaped like a grim reaper.|Strong in close combat.
+9|An undead shaped like a grim reaper.|Strong up close and uses magic.
+8|An undead shaped like a grim reaper.|Able to teleport.
+7|A large bee.|Beware its speed and poison sting.
+6|A large bee.|Attacks in swarms.
+5|A large bee.|Attacks with a sharp stinger.
+4|The strongest bear.|Shows no mercy to those nearby.
+3|A bear that hatches from eggs.|Its attacks can stun.
+2|A great bear with mighty arms.|Attacks with great strength.
+1|A blood-sucking night butterfly.|Attacks with its long feeding tube.
+0|None

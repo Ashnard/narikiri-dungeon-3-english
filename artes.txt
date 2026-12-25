@@ -1,0 +1,346 @@
+# number|name shown in battle|description|menu name when the first is over 12 letters
+2|Earthquake|Attack with a great earthquake.
+3|Icicle Fall|Freezing icicles keep foes at bay.
+4|Ice Tornado|Attack with a storm of ice.
+5|Acid Rain|Lower the defense of several enemies.
+6|Aska|Aska appears and attacks the enemy.
+7|Efreet|Summon Efreet.
+8|Eruption|Attack with lava and fireballs.
+9|Indignation|Attack with a giant bolt of lightning.
+10|Wall Wind|Raise a whirlwind around the target.
+11|Volt|Summon Volt.
+12|Undine|Summon Undine.
+13|Explode|Set off a blast right by the enemy.
+14|Origin|Summon Origin.
+15|God Breath|Crush enemies under wind pressure.
+16|Cyclone|Attack with a tornado.
+17|Thunder Blade|Attack with a sword of lightning.|ThunderBlade
+18|Sharpness|Raise one ally's attack.
+19|Shadow|Summon Shadow.
+20|Shooting Star|Call down meteors to attack.|ShootingStar
+21|Sylph|Summon Sylph.
+22|Storm|Attack with stones and wind.
+23|Stone Wall|Crush the enemy between stone walls.
+24|Stone Blast|Rain stones on the enemy's head.
+25|Spread|Attack with a column of water.
+26|Tidal Wave|Swallow enemies in a huge wave.
+27|Time Stop|Stop enemies for a few seconds.
+28|Dispel|Remove spell effects from allies.
+29|Divine Power|Cast four kinds of magic in a row.
+30|Tetra Spell|Cast four kinds of magic in a row.
+31|Demon's Lance|Pierce a foe with a demon's spear.|Demon Lance
+32|Tempest|Attack with tornadoes and heavy rain.
+33|Tractor Beam|Lift enemies up and drop them.
+34|Nurse|Restore 45％ of the party's HP.
+35|Gnome|Summon Gnome.
+37|Big Bang|Set off a huge blast by the enemy.
+38|Fire Wall|Raise a wall of flame under the enemy.
+39|Fire Storm|Strike with a storm of fire.
+40|Black Hole|Attack with extreme gravity.
+41|Freeze Lancer|Fire many piercing pillars of ice.|FreezeLancer
+42|Blizzard|Raise a fierce blizzard.
+43|Flame Wall|Set a fire trap that explodes on touch.
+44|Press|Drop a huge rock on the enemy.
+46|Maxwell|Summon Maxwell.
+47|Maelstrom|Attack with a giant whirlpool.
+48|Meteor Swarm|Drop huge meteors on the enemy.
+49|Recover|Cure one ally's status ailments.
+50|Luna|Luna fires lasers from the sky.
+53|Rock Break|Pierce the enemy with sharp rocks.
+54|Holy Breath|Restore HP little by little.
+55|Delay|Double the enemy's casting time.
+56|Stagnation|Make enemies stagger for longer.
+59|Lightning|Strike the enemy with lightning.
+63|Cure|Restore 65％ of one ally's HP.
+64|Antidote|Cure poison and weakness.
+66|Silence|Seal one enemy's spells.
+67|Wind Arrow|Fire a piercing arrow of magic.
+68|Stream Arrow|Fire piercing magic arrows in a row.
+71|Aqua Laser|Pierce a line of foes with a water jet.
+72|Air Thrust|Slice enemies with blades of wind.
+73|Air Blade|Slice foes with air along the ground.
+74|Aqua Spike|Fire high-speed, high-pressure water.
+75|Bloody Cross|Cut a cross with a cursed wave.
+76|Burn Strike|Rain countless fireballs from the sky.
+77|Crazy Comet|Call countless comets down on foes.
+79|Divine Saber|Strike with four bolts of judgment.
+80|Embrace End|Drop a coffin of ice on the enemy.
+81|E. Finality|Drop a giant sword from the heavens.
+82|Evil Sphere|Open a dark space that harms foes.
+83|Execution|Strike from above and below.
+84|Fearful Storm|Raise a storm of ruinous power.|FearfulStorm
+85|Flame Drive|Hurl three balls of fire.
+86|Ground Dasher|Attack with the force of broken earth.|GroundDasher
+87|Healing Stream|Greatly heal allies in the magic circle.|Heal Stream
+88|Healing Wind|Heal allies in the magic circle.
+90|I. Judgment|Strike with lightning and a sword.
+91|Judgment|Rain judgment on the whole area.
+92|Summon: Earth|The spirit Gnome attacks.|Smn. Earth
+93|Summon: Light|The spirit Luna attacks.|Smn. Light
+94|Summon: Corrine|The spirit Corrine attacks.|Smn. Corrine
+95|Summon: Water|The spirit Undine attacks.|Smn. Water
+96|Sacrifice|Give your life to cure all and attack.
+97|Negative Gate|Trap and attack foes in a dark space.|NegativeGate
+99|Prism Flasher|Rainbow swords rain on the enemy.|PrismFlasher
+100|Prism Sword|Rainbow swords rain on the enemy.
+102|Revive|Bring one ally back once if they fall.
+103|Shadow Edge|Pierce from below with a dark blade.
+104|Shining Spear|Pierce with a spear, then six swords.|ShiningSpear
+105|Spark Wave|Attack with a field of electricity.
+106|Stone Zapper|Throw arcs of stone at the enemy.
+107|Thrust Fang|Slice the enemy with vacuum blades.
+108|Twinkle Star|Strike with glaring shooting stars.
+109|Volcanic Ray|An eruption, then a rain of fire.
+110|Vortex Heat|Attack with pillars of fire from below.
+111|Volt Arrow|Attack with balls of lightning.
+112|Wind Slash|Slice the enemy with vacuum blades.
+113|Death Spell|Attack with piercing darkness.
+114|Protection|Raise a barrier that hurts enemies.
+115|Air Blade|Fire a piercing bolt of energy.
+116|Sword Rain|Cut a foe with a flurry of thrusts.
+117|Aqua Spiral|Fire a spear of water.
+118|Hit Symphony|Raise the party's accuracy for a while.
+119|Bloody Rose|Thrust upward, then stab in midair.
+120|Bomb Rain|Throw several exploding bottles.
+121|Burning Force|Fire a giant ball of flame.|BurningForce
+122|Healing Shot|Restore 30％ of one ally's HP.
+123|Healer|Restore 30％ of one ally's HP.
+124|Ice Hammer|Throw a hammer that freezes.
+125|Vanishing Act|Cover one enemy with a curtain. Gone!|VanishingAct
+126|Severing Wind|Lift with a whirlwind, then knock away.|SeveringWind
+127|Dhaos Collider|Fire a beam from a grounded fist.|DhaosCollidr
+128|Dhaos Laser|Fire a thick, piercing laser.
+129|Dark Eraser|Release dark energy.
+130|Escape|Flee from battle.
+131|Elemental Master|Fire lasers of each element in a row.|Elem. Master
+132|Escape|Flee from battle.
+133|Eternal Throw|Throw hammers until TP runs out.|EternalThrow
+134|Wind Seal|Trap an enemy, lift it and drop it.
+135|Gale Blade|Fire a bolt of wind.
+136|Card Barrage|Strike again and again from afar.
+137|Storm Blade|A thrust that calls lightning on a hit.
+138|Strange Dance|Give 30％ of your max TP to an ally.|StrangeDance
+139|Cleansing Chi|Cure poison and weakness.|CleansingChi
+140|Phantom|Lower enemy accuracy for a while.
+141|Go-Go Samba|Attack with musical notes.
+142|Stun Fang|A Demon Fang that stuns.
+143|Heaven's Roar|Fire a shot charged with lightning.|Heaven'sRoar
+145|Fierce Shot|Fire a piercing shot at the target.
+146|Power Stance|Raise attack for a while.
+147|Aurora Sword|A final arte for desperate moments.
+148|Great Upper|A punch followed by an uppercut.
+149|Crimson Shot|Fire an arrow wrapped in flame.
+150|Crimson Blade|Slash up, then throw a sword of fire.|CrimsonBlade
+151|Leaf Veil|Raise a whirlwind and flee the battle.
+152|Heavy Bomber|Make a huge ball of light up close.
+153|Hell Hurricane|A combo starting with a down blow.|HellHurrican
+154|Hide Party|Meet fewer enemies for a while.
+155|Swallow Shot|Fire a piercing shot from the air.
+156|Swallow Kick|Attack with a series of flying kicks.
+157|Leaf Step|Slip behind an enemy, unharmed.
+158|Dig Through|A charge that hits many times.
+159|Phoenix Dive|Rise in a phoenix aura, then dive.
+160|Pan Flurry|A flurry of blows with a frying pan.
+161|Ice Barrage|Strike again and again with icy fists.
+162|White Rain|Fire several arrows up at the target.
+163|Hip Attack|A tackle followed by a hip attack.
+164|Gamble|Roll the dice and trust your luck.
+166|Izuna Drop|Leap up, then spin down on a foe.
+167|Dimension Blade|Swing a force that cuts space itself.|Dimen. Blade
+168|Swift Thunder|Fire an arrow that calls lightning.|SwiftThunder
+169|Jiraiya|Call a giant toad with fierce breath.
+170|Guard Stance|Raise defense for a while.
+171|Heat Haze|Leap up and drop on an enemy's head.
+172|Resuscitate|Revive a fallen ally.
+173|Hidden Cloak|Meet fewer enemies for a while.
+174|Wind Scythe|Slice the enemy with a vacuum wave.
+175|Dodge March|Lower enemy accuracy for a while.
+177|Imperial Wing|A final arte for desperate moments.|ImperialWing
+178|Blast Palm|Thrust forward, then back again.
+179|Rising Dragon|A series of upward kicks.|RisingDragon
+180|Air Raid|A dashing thrust, then a leaping one.
+181|Warp Strike|Warp above an enemy and attack.
+183|Demon Fang+|A stronger Demon Fang.
+184|Double Demon Fang|A slash and a Demon Fang in a row.|Dbl.DemonFng
+185|Demonic Tiger Blade|A Demon Fang, then a run of slashes.|DemonicTiger
+186|Malian|A mighty thrust that hits many times.
+187|Spider Lily|Throw a run of flaming shuriken.
+188|Hellfire|Fire flames that hit many times.
+189|Mabo Curry|Cure ailments and restore 30％ HP.
+190|Dark Blade|A final arte for desperate moments.
+191|Miracle Voice|Attack with a mighty roar.|MiracleVoice
+192|Tiger Barrage|Slash up and down several times.|TigerBarrage
+194|Friendly Waltz|Restore 35％ of the party's HP.|FriendlyWltz
+195|Sleepy Lullaby|Attack with notes that bring sleep.|SleepLullaby
+196|Cheer|Cure other allies and restore 30％ TP.
+197|Para Ball|Throw a ball that paralyzes.
+198|Philia Bomb|Throw a powerful bottle at the enemy.
+199|Poison Hammer|Throw a hammer that poisons.|PoisonHammer
+200|Rage Laser|Attack with a laser of light.
+201|Thunder Throw|Throw a sword that calls lightning.|ThunderThrow
+202|Thunder Barrage|A ground combo into a Lightning Fist.|ThndrBarrage
+203|Lightning Blade|A thrust that calls lightning on a hit.|LightngBlade
+204|Lightning Fist|An uppercut, then a midair strike.|LightngFist
+205|Wind Volley|Fire several bolts of wind.
+206|Sky Tempest|A spinning slash in midair.
+207|Fang Barrage|A flurry of blows, then a big punch.
+208|Para Fang|A Demon Fang+ that paralyzes.
+209|Romb Shoulder|An uppercut, then another punch.|RombShoulder
+211|May Rain|Cut the enemy with a run of slashes.
+212|Raining Blossom|A diving kick, then a Triple Blossom.|RainBlossom
+213|Fatal Fury|Batter the enemy with fists and kicks.
+214|Triple Blossom|Three kicks while moving forward.|TriBlossom
+215|Search Gald|Pick up gald.
+216|Light Spear|Lift the enemy with spirit and thrust.
+217|Sexy Pose|Stun every enemy.
+218|Numbing Rumba|Attack with notes that stun.|NumbingRumba
+219|Vacuum Blade|Attack with great reach and power.
+220|Heaven Quake|Fire arrows up to rain on the enemy.
+221|Gale Shot|Fire a run of arrows.
+222|Ghost Fire|Take an item from an enemy.
+223|Raging Beast|A stronger form of Beast.
+224|Beast|Charge in and strike with a lion's spirit.
+225|Death Sky Bow|Fire an arrow that splits on impact.|DeathSky Bow
+226|Shatter Shot|Fire from midair and hit with rubble.
+227|Palm Strike|Step in with an open-palm blow.
+228|Rain Tempest|Sword Rain followed by Sky Tempest.
+229|Eagle Wing|Fire a run of arrows from the air.
+230|Chi Healing|Gather spirit and restore 35％ HP.
+231|Smile|Stun one enemy.
+232|Snipe Air|A strong thrust from the air.
+233|Bribe|Make one enemy run away.
+234|Dragon Fangs|A run of keen slashes.
+235|Dragon Flash|Afterimages of a fast dash cut foes.
+236|Revival|Revive a fallen ally.
+237|Stop Flow|Stop enemies for a few seconds.
+238|Great Fang|Fire a giant arrow.
+239|Tetra Assault|A quick combo of punches.|TetraAssault
+240|Frozen Fang|Fire an arrow wrapped in cold.
+241|Thunder Sword|Uppercut, body blow, then lightning.|ThunderSword
+242|Ice Fist Combo|Punches and kicks ending with Beast.|IceFistCombo
+243|Special Meal|Restore 30％ of the party's HP.
+244|Dragon Slayer|Fire one large arrow and four small.|DragonSlayer
+245|Double Image|Create a double that copies you.
+246|Valkyria Saber|Each blow fires a ball of light.|ValkyriaSabr
+247|Valkyria Strike|A long run of slashes.|ValkyriaStrk
+249|Damage Shot|Cut one enemy's current HP by 10％.
+250|Eagle Fall|Fire spirit from above, then dive kick.
+251|Cleave!|Slash down after Thunder Rend.
+256|Lightning|Strike the enemy with lightning.
+266|Swallow Kick|Three spinning kicks in midair.
+267|Beast|A palm blow, then a burst of spirit.
+270|Phoenix Dive|Rise in a phoenix aura, then dive.
+273|Super Pan Flurry|A Pan Flurry that ends in a blast.|SuprPanFlury
+274|Ingredientize|Turn an enemy into an ingredient.|Ingredntize
+276|Lilith's Cooking|Unused.|LilithsDish
+277|Burst Blade|Strike with fierce, exploding slashes.
+278|Burning Rend|Devastation, then a rising axe blow.
+279|Devastation|Shatter the ground and hurl the rocks.
+281|Fallen Leaves|Quick thrusts, then a sweeping slash.|FallenLeaves
+282|Deathnell|Rain lasers from the heavens.
+283|Shadow Flash|Throw a dagger with blinding speed.
+284|Final Prayer|A manly last resort, full of soul.
+285|Wind Call|Raise a small whirlwind.
+286|Fang Volley|Fire three arrows of wind in a row.
+287|Azure Fangs|A combo, then a wave of air.
+288|Wolverine|Spinning kicks in quick succession.
+289|Moon Grace|Spinning kicks into a Moon Spiral.
+290|Phantom Return|Slash through a foe and back again.|PhantomRetrn
+291|Moon Rift|A wave of air that arcs like the moon.
+292|Moon Breaker|An axe blow that hurls foes back.
+293|Lotus Guard|Hurl a foe back and heal nearby allies.
+294|Rising Slash|Two slashes that strike airborne foes.
+295|Rising Falcon|Soar up, then dive at the enemy.|RisingFalcon
+296|Crushing Drop|Leap up and slam down the axe.|CrushingDrop
+297|Item Thief|Trip into a foe and take an item.
+298|Bloom Combo|A staff blow, then a thrown dagger.
+299|Crescent Moon|Swing the axe in a crescent.|CrescentMoon
+300|Void Shot|Shoot a swift arrow from the air.
+301|Air Buster|Hurl a foe back with a mighty thrust.
+302|Kamikaze Tackle|A low, spinning, manly body blow.|KamikazeTckl
+303|Sky Slash|Warp up and drop with the sword.
+304|Mirror Spear|Step back and throw a piercing knife.
+305|Inferno Moment|A final arte for desperate moments.|InfernoMomnt
+306|Frost Lance|A manly dive with a spear of cold.
+307|Outburst|Smash the ground for a wave of light.
+308|Thunder Call|A manly rising axe blow with lightning.
+310|Damage Guard|Block every attack, magic included.
+311|Raging Flame|Fire an exploding arrow upward.
+312|Thunder Fang|Strike with the power of lightning.
+313|Hurricane Thrust|A spinning slash, then a mighty thrust.|HurricaneThr
+314|Remiel Layer|Throw a fan of weapons.
+315|Dragon Flame|Fire an arrow with a dragon of flame.
+316|Lotus Stream|Fire a ball of pressurized water.
+317|Burst Seal|Hurl a foe back with a sticking seal.
+318|Power Seal|May lower a foe's defense for a while.
+319|Flying Seal|A Power Seal that is thrown.
+320|Life Seal|Drain an enemy's HP to restore yours.
+321|Ice Fan|Fire a fan of five water arrows.
+322|Falling Flash|Launch with a spin, then thrust.|FallingFlash
+323|War Cry|Strike with raw, manly spirit.
+324|Thousand Rifts|Hit a launched foe with rapid thrusts.|1000 Rifts
+325|Hunting Beast|Hurl a foe back with a lion's spirit.|HuntingBeast
+326|Gale Slayer|Launch a foe and knock it down again.
+327|Twin Moon Dance|Devastation, then a Crescent Moon.|TwinMoonDanc
+328|Solfege|Three charging blows, then a spin.
+329|Twin Combo|Four slashes with alternating swords.
+330|Axe Kick Combo|Manly axe blows, then a run of kicks.|AxeKickCombo
+331|Azure Edge|Attack with a slash and a shock wave.
+332|Guardian|Block every attack, magic included.
+333|Twin Crescent|Trace the moon's arc twice.|TwinCrescent
+334|Spirit Seal|Drain a foe's HP to restore your TP.
+336|Rain Tiger|A flurry of thrusts, then two slashes.
+337|Moon Spiral|A crescent kick that hits flying foes.
+338|Rising Shot|Leap up while firing spirit bolts.
+339|Falcon's Crest|A final arte for desperate moments.|FalconsCrest
+340|Setting Sun|Fire four homing arrows.
+341|Wild Geese|A final arte for desperate moments.
+342|Hell Pyre|Dive from the air to the ground.
+343|Sky Render|A final arte for desperate moments.
+344|Mad King's Dance|Advance, swinging two swords wildly.|MadKingDance
+345|Hysteric Glamour|Rouse the party and raise its attack.|HystrGlamour
+346|Sexy Dynamite|Explosive charm strikes on all sides.|SexyDynamite
+347|Poison Kiss|A dangerous blown kiss with poison.
+348|Numbing Wink|Paralyze enemies with alluring charm.
+349|Dangerous Bomber|Roll a bomb like a bowling ball.|Dngr. Bomber
+350|Deluxe Bomber|Roll a bomb that makes a huge blast.|DeluxeBomber
+351|Skunk Finger|A poison attack with feeling in its fist.
+352|Lion Kick|Many kicks powered by bare feet.
+353|Hopping Jababa|Bounce and crush foes over and over.|HopingJababa
+354|Bungee Jababa|Leap high and crash down on a foe.|BungeeJababa
+355|Dolly-Go-Round|Attack while spinning forward.|DollyGoRound
+356|Shield Strike|Thrust the shield for a shock wave.|ShieldStrike
+357|Shield Bash|Hit the enemy hard with the shield.
+358|Thousand Slash|Assault the enemy with heavy thrusts.|1000 Slash
+359|Save the Queen|A great run of slashes and waves.|SaveTheQueen
+360|Jet Boots|Unused.
+361|R. BLADE|Slash repeatedly with charged hands.
+362|R. CANNON|Fire a bolt from the beam arm.
+363|R. DRILL|Thrust again and again with a drill arm.
+364|R. DRAGON|Crush the enemy with a giant arm.
+365|X. BUSTER|A final arte for desperate moments.
+366|Satellite|Unused.
+367|Slam!|Ram the enemy at full force.
+368|Kah!|Leap up and strike the enemy.
+369|Wild Beating|Ram the enemy again and again.
+370|Shadow Needle|Hardened hair stabs in all directions.|ShadowNeedle
+371|Shadow Whisper|Fire a shock wave along the ground.|ShadowWhispr
+372|Dragon Tail|Hardened hair bursts from the ground.
+373|Dark Force|Strike a line of foes with evil energy.
+374|Blazing Beast|Beast, then a rising ball of fire.|BlazingBeast
+375|Fatal Dance|Strike with countless slashes.
+376|Genocide Braver|Fire a blast of evil energy.|GenocideBrav
+377|Taiko Master|A: Don  B: Ka  Once per battle.
+378|Boar, Deer, Moon|Throw flower cards from afar.|Flower Cards
+379|Water Yo-Yo|A skilled combo in the festival spirit.
+380|Risky Bet|Roll the dice and trust your luck.
+381|Apple Gel 100G|Restore 30％ of an ally's HP for gald.|AppleGel100G
+382|Orange Gel 100G|Restore 30％ of an ally's TP for gald.|OrangeGl100G
+383|Melange Gel 500G|Restore one ally's HP and TP for gald.|MelangeG500G
+384|Elixir 3000G|Fully restore an ally's HP, TP for gald.
+385|Antidote Shot|Cure one ally's poison and weakness.|AntidoteShot
+386|Electric Shock|Attack with a jolt of electricity.|ElecShock
+387|Doping Shot|Raise an ally's attack with a drug.
+388|Scratch|Scratch repeatedly with sharp claws.
+389|Cat Punch|A strong punch with a big, soft paw.
+390|Twin Sky Slash|A fierce run of slashes.|TwinSkySlash
