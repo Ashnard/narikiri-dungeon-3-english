@@ -22,7 +22,7 @@ An unofficial English patch for **Tales of the World: Narikiri Dungeon 3** (Game
 
 You need your own clean dump of the Japanese game (`B3TJ`). No ROM is included.
 
-| | Japanese game | Patched game (v1.1) |
+| | Japanese game | Patched game (v1.0) |
 |---|---|---|
 | Size | 16,777,216 bytes | 16,777,216 bytes |
 | CRC32 | `1867CCEF` | `B4382CC0` |
@@ -50,9 +50,7 @@ You need Python 3.11 or newer, armips v0.11.0 at `tools/armips/armips.exe` and t
 
     python -X utf8 tools/check.py          # build and verify the game and the patch
     python -X utf8 tools/test_insert.py    # run the tests
-    python -X utf8 tools/release.py        # write the release files to release/
-
-The build writes the game to `build/` under its full title and version, such as `Tales of the World - Narikiri Dungeon 3 (Eng) (v1.1).gba`. The version is set in `tools/version.py`.
+    python -X utf8 tools/release.py 1.0    # write the release files to release/
 
 Dialogue is in `english.json`, names and terms in `glossary.md`, and technical notes in `docs/`.
 

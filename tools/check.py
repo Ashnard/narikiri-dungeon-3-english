@@ -3,7 +3,6 @@ import re
 import hashlib
 import struct
 from check_rom import ROOT, check
-from version import NAME
 from extract import candidates
 import bps
 import vwf
@@ -196,10 +195,8 @@ def main():
     patch = bps.make(src, target)
     if bps.apply(src, patch) != target:
         raise RuntimeError("patch mismatch")
-    # The other tools open the short name. The full title is the copy to play.
-    for name in ("narikiri3-en", NAME):
-        (output / f"{name}.bps").write_bytes(patch)
-        (output / f"{name}.gba").write_bytes(target)
+    (output / "narikiri3-en.bps").write_bytes(patch)
+    (output / "narikiri3-en.gba").write_bytes(target)
     print(len(rows), "entries, identity and BPS verified", hashlib.sha1(target).hexdigest())
 
 
