@@ -39,7 +39,7 @@ def patch(rom):
     def point(pos, label):
         if label not in offsets:
             offsets[label] = 0x08000000 + POOL + len(pool)
-            pool.extend(label.encode("ascii") + b"\0")
+            pool.extend(label.encode("cp932") + b"\0")
             pool.extend(bytes(-len(pool) % 4))
         struct.pack_into("<I", out, pos, offsets[label])
 
@@ -54,6 +54,10 @@ def patch(rom):
         if not label or len(label) > CELLS:
             raise ValueError(label)
         point(record+4, label)
+        # Name entry refuses the full name of an existing character. It compares
+        # five wide letters at most, as typed. No other code reads this field.
+        if len(label) <= 5 and label.isalpha():
+            point(record, "".join(chr(ord(c)+0xfee0) for c in label))
         alias = struct.unpack_from("<I", rom, record+12)[0]
         if alias in ALIASES:
             point(record+12, ALIASES[alias])

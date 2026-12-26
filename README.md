@@ -22,11 +22,11 @@ An unofficial English patch for **Tales of the World: Narikiri Dungeon 3** (Game
 
 You need your own clean dump of the Japanese game (`B3TJ`). No ROM is included.
 
-| | Japanese game | Patched game (v1.0) |
+| | Japanese game | Patched game (v1.1) |
 |---|---|---|
 | Size | 16,777,216 bytes | 16,777,216 bytes |
-| CRC32 | `1867CCEF` | `B4382CC0` |
-| SHA-1 | `263B5BA40B1E0AFBC2C23F478CC83F794846A47F` | `95A3F8DF57FC0520E2D1DDD1E3A41DAEE2B2D4CC` |
+| CRC32 | `1867CCEF` | `4587BF12` |
+| SHA-1 | `263B5BA40B1E0AFBC2C23F478CC83F794846A47F` | `9804AB6BFDC1D549565D982410FC7635C336641E` |
 
 1. Download the zip from the [Releases page](https://github.com/Ashnard/narikiri-dungeon-3-english/releases) and unpack it.
 2. Apply the `.bps` file to your dump with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in a browser) or [Floating IPS](https://github.com/Alcaro/Flips).
@@ -38,7 +38,7 @@ On 11 missions you have not cleared yet, the help line for Teams or Outfit has a
 
 ## Known limits
 
-- Nobody has played the whole game in English in one go. The first five missions were played normally. The later missions, Druaga's Tower and the ending were run in the game with scripts that weakened enemies, moved teams and skipped some steps.
+- Nobody has played the whole game in English in one go. The first five missions were played normally, and the start of the sixth. The later missions, Druaga's Tower and the ending were run in the game with scripts that weakened enemies, moved teams and skipped some steps.
 - It was tested in the Mesen emulator only, not on real hardware.
 - Some battle names are shortened to fit, and a few obscure monster names are guesses.
 
@@ -50,7 +50,9 @@ You need Python 3.11 or newer, armips v0.11.0 at `tools/armips/armips.exe` and t
 
     python -X utf8 tools/check.py          # build and verify the game and the patch
     python -X utf8 tools/test_insert.py    # run the tests
-    python -X utf8 tools/release.py 1.0    # write the release files to release/
+    python -X utf8 tools/release.py        # write the release files to release/
+
+The build writes the game to `build/` under its full title and version, such as `Tales of the World - Narikiri Dungeon 3 (Eng) (v1.1).gba`. The version is set in `tools/version.py`.
 
 Dialogue is in `english.json`, names and terms in `glossary.md`, and technical notes in `docs/`.
 

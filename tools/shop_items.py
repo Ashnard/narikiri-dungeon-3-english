@@ -10,6 +10,11 @@ POOL, POOL_END = 0xfda000, 0xfde000
 # The lookup is stored over the relocated Japanese text at 1C25B8.
 CALLS, RECORD, CODE = (0xd1748,0xd908a), 0x65bc, 0x1c25b8
 CELLS = 10
+# The enhance list prints a costume mark right after the name, then a price of
+# five cells from cell 10, which would cover the mark after ten letters. Prices
+# under 10000 start one cell later with four cells. The code replaces the
+# relocated Japanese text at 1C2EE4 ("Each team can cook once per turn").
+PRICE, PRINT, PRICE_CODE, PRICE_END = 0xd90be, 0x1da8, 0x1c2ee4, 0x1c2f28
 
 # Item number: name, description, owner. The last line of the text is derived.
 ROOTS = {
@@ -154,4 +159,18 @@ def patch(src, latin):
         if src[site:site+4] != branch(site,RECORD):
             raise ValueError(f"Unexpected shop lookup at {site:x}")
         rom[site:site+4] = branch(site,CODE)
+    if src[PRICE:PRICE+4] != branch(PRICE,PRINT) or \
+            rom.find(struct.pack("<I",0x8000000+PRICE_CODE)) >= 0:
+        raise ValueError("Unexpected enhance price code")
+    code = struct.pack("<10H3I",
+        0x4b04,          # ldr r3,=10000
+        0x429a, 0xda03,  # cmp r2,r3; bge print
+        0x7901, 0x3101,  # ldrb r1,[r0,#4]; add r1,#1
+        0x7101, 0x4902,  # strb r1,[r0,#4]; ldr r1,="%4d"
+        0x4b03, 0x4718,  # print: ldr r3,=PRINT; bx r3
+        0, 10000, add(b"%4d\0"), 0x8000001+PRINT)
+    if PRICE_CODE%4 or PRICE_CODE+len(code)>PRICE_END:
+        raise ValueError("No room for the enhance price code")
+    rom[PRICE_CODE:PRICE_CODE+len(code)] = code
+    rom[PRICE:PRICE+4] = branch(PRICE,PRICE_CODE)
     return bytes(rom)

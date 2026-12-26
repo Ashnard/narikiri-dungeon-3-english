@@ -11,3 +11,7 @@ Team titles and bonuses have nine letters. A plus or minus sign stands for up an
 Use Dr. Brown and Dr. White in full. "Professor" alone is the form of address. The girl's catchphrase is "Tomorrow's always tougher!" The Katz say meow. Max forgets words and says "that thing". Meredy speaks broken English. The two from a hundred days ahead call Caro "flatty".
 
 Mission hints on the deployment page are the one addition to the original text. Keep them to one short, plain line without story spoilers, and only where a hero, costume or item changes something in that mission.
+
+Jokes about the girls' chests are kept but toned down to "figure" or "curvy", since several of the characters are minors.
+
+The ships are the @D I (the first, stolen in the opening) and the @D II, always with Roman numerals.

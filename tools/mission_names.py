@@ -7,15 +7,15 @@ from opening import pack, unpack
 
 BASE, ENTRIES, START, END = 0x750a00, 69, 0x750b18, 0x752acc
 OUTLINE, INK = 1, 6
-# "Encounter Ruins" is three pixels too wide.
-NAMES = ("Encounter Ruin","Remi Ruins B1","Atamoni Temple","Oracle Chapel",
-         "Castle Dungeon","Remi Ruins B2","Time Drift","Despair Palace",
-         "Rebirth Gate","Remi Ruins B3","Elven Forest","Katz Village",
+# N stands for a narrow n, so "Encounter Ruins" fits.
+NAMES = ("ENcouNter RuiNs","Remi Ruins B1F","Atamoni Temple","Oracle Chapel",
+         "Castle Dungeon","Remi Ruins B2F","Time Drift","Despair Palace",
+         "Rebirth Gate","Remi Ruins B3F","Elven Forest","Katz Village",
          "Regent's Manor","Human Ranch","Betrayal Fort","Remi Depths",
          "Magitech Lab","Flame Maze","Ice Cavern","Coliseum",
          "Time Drift 2","Ancient City","Sky Fortress","E. Rebirth Gate",
          "W. Rebirth Gate")
-GLYPHS = {**FONT, "1":"2622227", "2":"e11688f", "3":"e11611e", ".":"0000001"}
+GLYPHS = {**FONT, "1":"2622227", "2":"e11688f", "3":"e11611e", ".":"0000001", "N":"0006555"}
 WIDTHS = {" ":2, ".":1}
 
 

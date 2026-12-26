@@ -54,21 +54,21 @@ REWARDS = {
 }
 
 RECIPES = [
-    ("Rice Ball","Made with love."),
+    ("Onigiri","Made with love."),
     ("Sashimi","A nutritious taste of the sea."),
     ("Fruit Punch","A medley of sweet fruit."),
     ("Meat Pot","Simple, hearty and filling."),
     ("Fish Pot","A hot pot to warm you up."),
     ("Salad","A mix of crisp, fresh veggies."),
-    ("Napolitan","Pasta in a rich tomato sauce."),
+    ("Pasta","Noodles in a rich tomato sauce."),
     ("Fruit Sub","A naturally sweet sandwich."),
     ("Juice","A blend of your favorite fruits."),
     ("Burger","Grilled meat on a bun."),
-    ("Omelet Rice","A favorite at any age."),
+    ("Omurice","A favorite at any age."),
     ("Risotto","Rice simmered in broth."),
     ("Sandwich","Perfect for a packed lunch."),
     ("Paella","Bursting with seafood and flavor."),
-    ("Pescatore","A fisherman's seafood pasta."),
+    ("Seafood Pasta","A fisherman's favorite."),
     ("Toast","Sweet, fluffy French toast."),
     ("Rolls","Cabbage rolls full of juicy meat."),
     ("Beef Stew","Simmered low and slow."),
@@ -102,10 +102,10 @@ MESSAGES = {
     0xd8454: (0x1c2f28,"%0t%lMake %s?"),
     0xd8468: (0x1c2f40,"%0t%lDelicious! Cooking succeeded."),
     0xd84fc: (0x1c2f64,"%0t%lYuck! Cooking failed."),
-    0x9ac4: (0x1121ac,"Restore %d%% HP and TP"),
-    0x9ad0: (0x1121c0,"Restore %d%% HP"),
-    0x9b0c: (0x1121d0,"Restore %d%% TP"),
-    0x9b10: (0x1121e0,", cure ailments"),
+    0x9ac4: (0x1121ac,"Restores %d%% HP/TP"),
+    0x9ad0: (0x1121c0,"Restores %d%% HP"),
+    0x9b0c: (0x1121d0,"Restores %d%% TP"),
+    0x9b10: (0x1121e0,", cures ailments"),
     0xcd490: (0x1be6a0,"Plan"),
     0xcc0dc: (0x1be62c,"%s"),
     0xca870: (0x1be508,"Remove arte"),
@@ -115,6 +115,7 @@ MESSAGES = {
     0x12b68: (0x1138d8,"%hNoMagic%h"),
     0xb2860: (0x147ec8,"%0tChoose one team\nto guard these stairs."),
     0xb060c: (0x147a60,"Druaga's Tower Top"),
+    0xd49b0: (0x1c23b4,"%0t%lLV %2d  %s"),
     0xd57ac: (0x1c26cc,"%0t%l%s and %s\nare already on a team."),
     0xf1d304: (0x1be59c,"Remove equipment."),
 }
@@ -128,8 +129,8 @@ for i,(offset,label) in enumerate(zip((0x1be6dc,0x1be6cc,0x1be6c0,0x1be6b4,0x1be
     MESSAGES[0xf1d3c8+i*4] = (offset,label)
 
 
-SHORT = {"Rice Ball":"Onigiri","Fruit Punch":"Punch","Napolitan":"Pasta",
-         "Fruit Sub":"FruitSub","Omelet Rice":"Omurice","Pescatore":"Seafood",
+SHORT = {"Fruit Punch":"Punch",
+         "Fruit Sub":"FruitSub","Seafood Pasta":"Seafood",
          "Beef Stew":"Beef Pot","Cream Stew":"Stew","Curry Rice":"Curry"}
 
 
@@ -152,7 +153,7 @@ def graphics(src,rom,latin):
         return src[base+i*32:base+i*32+32]
     for first,n,label in [(0xd9,7,"Newest"),(0x100,4,"All"),(0x104,4,"Items"),
                           (0x108,6,"Food"),(0x10e,8,"Roots"),(0x116,4,"Equip"),
-                          (0x95,4,"Off"),(0x282,10,"Formation")]:
+                          (0x95,4,"Remove"),(0x282,10,"Lineup")]:
         bg = bytearray()
         for row in range(2):
             for col in range(n):

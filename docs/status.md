@@ -1,6 +1,6 @@
 # Mission menus and altar
 
-Build SHA-1 `95a3f8df57fc0520e2d1ddd1e3a41daee2b2d4cc`. The base ROM is unchanged. The rebuilt BPS reproduces the 16 MiB English build byte for byte.
+Build SHA-1 `9804ab6bfdc1d549565d982410fc7635c336641e`. The base ROM is unchanged. The rebuilt BPS reproduces the 16 MiB English build byte for byte.
 
 The settings rows, controller mapping, minimap, suspend and party text are in tools/settings.py. The item, cooking, formation and tactics patch in tools/mission_menu.py covers 49 item records and 22 recipes. Mesen samples in work/qa include ch1cfg4, art1, itemsc, cookc, statusa, lineupc and tacticsc. The first recipe and missing ingredient prompt were checked. Later recipes, rare items and successful cooking still need visual review.
 
@@ -13,7 +13,7 @@ The Change and Inspect tabs, help lines, confirmation and already-equipped messa
 - 4959 entries in english.json. The optional chats (scenes 600 to 715) and the daily town talk (800 to 841) are complete. About 420 of the town lines are developer notes such as "Cress / Encounter Ruins", translated in case they appear. The rest cover the opening, every mission with its briefing, night, morning and town scenes, the final battle and both endings, Druaga's Tower, the Katz Village tournament, all 17 legends and 9 stone tablets, the town afterward, Dr. Brown's second briefing, every victory and defeat condition, the system messages met along the way, and the lab scenes after a failed or abandoned mission.
 - Town menus: tools/menu_labels.py draws the tab labels, shop signs and small sprites. tools/town_menu.py holds the save, shop, library, deployment, place name and trap text and 37 hero profiles.
 - Shops: tools/shop_items.py translates the costume roots and gives the shop lists a second item table with names of ten letters or fewer. The inventory keeps the full names.
-- Mission names on the mission list and deployment screen are graphics, drawn by tools/mission_names.py. "Encounter Ruin" loses its last letter to fit.
+- Mission names on the mission list and deployment screen are graphics, drawn by tools/mission_names.py. "Encounter Ruins" uses a narrower n to fit.
 - Battle quotes for every playable character, at the start of a fight and on defeat. The tables at 0xDD5438 and 0xDD5870 are indexed by speaker number.
 - Messages for treasure, gald, traps, confusion and defeated teams. tools/speakers.py sends six name lookups to the English compact names. The withdrawal message was seen in play. The turn limit is 30 turns in some later missions and 60 on each floor of Druaga's Tower. Its message was checked in a temporary debug ROM. The first mission has no limit. The trap menu was seen in missions 14 and 26. The other trap messages have not been seen on screen.
 - Battle names for all 212 enemy records in tools/enemies.py, nine letters at most. Several Japanese names are obscure, so Owfish, Laukamar, Carvadile, Salorisa, Spirium and ProseHare are guesses. The enemy data window marks elements with O D L T E A W F (Origin, Dark, Light, Thunder, Earth, Aqua, Wind, Fire).
@@ -34,11 +34,21 @@ If only english.json and the pointer ranges in tools/check.py change, the checks
 
 Run `python -X utf8 tools/wardrobe_qa.py` for the 34,521-frame clean-boot route. It reaches Inspect after rejecting and accepting a costume change. See work/qa/wardrobe-en. The Inspect replay in work/qa/wardrobe-skills covers all six starting costume records, including Demon Fang, Inspect Eye and Rover Item. Skill descriptions have static checks only.
 
-Build 95a3f8df passed all seven replays: the cold boot (162 event reads, 161 distinct strings), the costume route, the town tour, both opening runs, the chapter 1 captures (88 event reads) and the unbroken chapter 1 run (254 distinct strings). It includes the mission hints, the English title logo, the smoother opening captions and the "Turns left" countdown.
+Build 9804ab6b passed all seven replays. The earlier build 95a3f8df also did: the cold boot (162 event reads, 161 distinct strings), the costume route, the town tour, both opening runs, the chapter 1 captures (88 event reads) and the unbroken chapter 1 run (254 distinct strings). It includes the mission hints, the English title logo, the smoother opening captions and the "Turns left" countdown.
 
 Build 456ecca1, with wider name boxes and English lever names, passed the 32,562-frame Mesen cold boot, the 34,521-frame costume route, the town tour, both opening runs, the seven chapter 1 replays (88 event reads) and the unbroken chapter 1 run (town reached at frame 85,378, 254 distinct strings). In the cold boot all 162 event reads matched ROM bytes and the English source, covering 161 distinct strings. The 56 samples in work/qa/ruins show the town route, lab, confrontation, briefing, conditions, mission start, movement prompt and both menus. The end state is work/first-orders.mss. The test stops at the first orders, before completing a battle. The battle quotes and most system messages are not on this route. Four long quotes and the one-lead defeat message were checked in temporary debug ROMs. The others have static width checks only.
 
 Run `python -X utf8 tools/check.py`, `python -X utf8 tools/test_insert.py` and `python -X utf8 tools/first_orders.py`. Fifty component tests cover hero names in small boxes, the minimap hint, joined lines, narrow letters in entered names, the monster book, team titles and element discs, the attacks, battle messages and ring labels, the scene viewer, bare percent signs, false references, menu labels, mission names, the shop table, formatter codes, condition widths, mission end messages, enemy names, list titles, text bounds, keyboard defaults, speaker aliases, sprite compression, command layouts, palette boundaries, page layout, battle quotes and 64 ruins event references. Before a release or after a code change, run `python -X utf8 tools/chapter_qa.py --record`. Relocated text moves with each edit, so the altar, boss and aftermath captures must be replayed then. The route checker compares logged pre-substitution strings with english.json and the ROM. It does not check unvisited branches, graphics or visual substitutions.
+
+## Review for v1.1
+
+- Every line in the scenes was read against the Japanese and seen in its text box, except scene 999, a card left from development. 101 entries changed. The conditions name Frio and Caro as Mimics.
+- 194 runs of Japanese left in the ROM were traced. None is text the game shows in play. Name entry keeps its two kana pages, as in the original.
+- Name entry again refuses the name of an existing character, as the original does. tools/speakers.py points the name check at full-width names.
+- The enhance, buy and sell lists of the Costume Shop keep the costume mark after ten-letter names (tools/shop_items.py).
+- Playtests by agents covered a cold boot with every town menu, the first mission with a retreat, the second up to its hall, battles, doors, a chest, a lever and a defeat in the fifth, and the start of the sixth, in English and without freezes. Two defeats in the first mission were staged by lowering HP.
+- Known limits: "Dr.Brown" has no space in the INFO box, some shop names are shortened, Colette's name can touch an enemy's on the battle HP bar, and element letters run together in the enemy window.
+- Not seen in play: "Fight?", rocks, keys, and most defeat quotes. They have width checks only.
 
 ## Mission hints
 

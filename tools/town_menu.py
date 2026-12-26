@@ -17,17 +17,17 @@ PROFILES = 0x1c06e0
 # Location names: full-width table for messages, compact table for save data.
 PLACES = {
     (0x147098,0x1c1c54): "Encounter Ruins",
-    (0x147084,0x1c1c48): "Remi Ruins B1",  # compact original says 1F
+    (0x147084,0x1c1c48): "Remi Ruins B1F",  # compact original says 1F
     (0x147074,0x1c1c38): "Atamoni Temple",
     (0x147068,0x1c1c28): "Oracle Chapel",
     (0x147058,0x1c1c18): "Castle Dungeon",
-    (0x147044,0x1c1c08): "Remi Ruins B2",
+    (0x147044,0x1c1c08): "Remi Ruins B2F",
     (0x147034,0x1c1bf8): "Time Drift",
     (0x147028,0x1c1be4): "Despair Palace",
     (0x14701c,): "East Rebirth Gate",
     (0x147010,): "West Rebirth Gate",
     (0x1c1bd8,): "Rebirth Gate",
-    (0x146ffc,0x1c1bc8): "Remi Ruins B3",
+    (0x146ffc,0x1c1bc8): "Remi Ruins B3F",
     (0x146ff0,0x1c1bbc): "Elven Forest",
     (0x146fe0,0x1c1bb0): "Katz Village",
     (0x146fd4,0x1c1ba0): "Regent's Manor",
@@ -174,7 +174,7 @@ DIALOGUE = {
     0x1c2d6c: "%0t%lChoose a legend to read.",
     # Deployment
     0x1c2590: "%0t%lDeploy to the selected space-time.",
-    0x1c25b8: "%0t%lView an outline\nof the selected mission.",
+    0x1c25b8: "%0t%lView a map\nof the selected mission.",
     0x1c25e8: "%0t%lView the victory conditions\nof the selected mission.",
     0x1c261c: "%0t%lView the monsters that appear\nin the selected mission.",
     0x1c2658: "%0t%lOrganize the members to deploy.",

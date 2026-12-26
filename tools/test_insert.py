@@ -1,3 +1,4 @@
+import unicodedata
 import unittest
 import re
 import struct
@@ -345,7 +346,14 @@ class SpeakerTests(unittest.TestCase):
 
         for i in range(speakers.COUNT):
             pos = speakers.FIRST + 20*i
-            self.assertEqual(src[pos:pos+4], result[pos:pos+4])
+            name = label(pos+4)
+            if len(name) <= 5 and name.isalpha():  # name entry refuses these
+                addr = struct.unpack_from("<I", result, pos)[0] - 0x08000000
+                wide = result[addr:result.index(0, addr)].decode("cp932")
+                self.assertEqual(unicodedata.normalize("NFKC", wide), name)
+                self.assertEqual(len(wide.encode("cp932")), 2*len(name))
+            else:
+                self.assertEqual(src[pos:pos+4], result[pos:pos+4])
             self.assertEqual(src[pos+16:pos+20], result[pos+16:pos+20])
             self.assertTrue(0 < len(label(pos+4)) <= result[0xc760e])
             if i != 93:  # last alias is player RAM
