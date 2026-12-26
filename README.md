@@ -22,11 +22,11 @@ An unofficial English patch for **Tales of the World: Narikiri Dungeon 3** (Game
 
 You need your own clean dump of the Japanese game (`B3TJ`). No ROM is included.
 
-| | Japanese game | Patched game (v1.1) |
+| | Japanese game | Patched game (v1.2) |
 |---|---|---|
 | Size | 16,777,216 bytes | 16,777,216 bytes |
-| CRC32 | `1867CCEF` | `4587BF12` |
-| SHA-1 | `263B5BA40B1E0AFBC2C23F478CC83F794846A47F` | `9804AB6BFDC1D549565D982410FC7635C336641E` |
+| CRC32 | `1867CCEF` | `C01E7864` |
+| SHA-1 | `263B5BA40B1E0AFBC2C23F478CC83F794846A47F` | `E30F1898EEDC01B73C8516CC5B06B26833C9DB8A` |
 
 1. Download the zip from the [Releases page](https://github.com/Ashnard/narikiri-dungeon-3-english/releases) and unpack it.
 2. Apply the `.bps` file to your dump with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in a browser) or [Floating IPS](https://github.com/Alcaro/Flips).
@@ -52,7 +52,7 @@ You need Python 3.11 or newer, armips v0.11.0 at `tools/armips/armips.exe` and t
     python -X utf8 tools/test_insert.py    # run the tests
     python -X utf8 tools/release.py        # write the release files to release/
 
-The build writes the game to `build/` under its full title and version, such as `Tales of the World - Narikiri Dungeon 3 (Eng) (v1.1).gba`. The version is set in `tools/version.py`.
+The build writes the game to `build/` under its full title and version, such as `Tales of the World - Narikiri Dungeon 3 (Eng) (v1.2).gba`. The version is set in `tools/version.py`.
 
 Dialogue is in `english.json`, names and terms in `glossary.md`, and technical notes in `docs/`.
 

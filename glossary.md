@@ -19,7 +19,7 @@ Use English name order without honorifics. Keep full names in dialogue.
 | たびだちのカギ | Departure Key |
 | きぼうのカギ | Hope Key |
 | いにしえのカギ | Ancient Key |
-| フリオ | Frio |
+| フリオ | Julio |
 | キャロ | Caro |
 | ドリーム | Dream |
 | エルレイン | Elrane |
@@ -81,7 +81,7 @@ Use English name order without honorifics. Keep full names in dialogue.
 | 魔科学砲 | magitech cannon |
 | イガグリ流 | Igaguri school |
 | リバース伝説 | Rebirth legend |
-| 悪フリオ / 敵キャロ | Evil Frio / Evil Caro |
+| 悪フリオ / 敵キャロ | Evil Julio / Evil Caro |
 | ルーツ | Roots (menu), costume base (descriptions) |
 | ふく | Outfit (tab) |
 | とくぎ / さくせん / どうぐ / たいれつ | Artes / Plan / Items / Order (battle ring) |
@@ -95,4 +95,4 @@ Use English name order without honorifics. Keep full names in dialogue.
 | 来夢来人 | the Limelight |
 | さくら食堂 | Sakura Diner |
 
-Frio and Caro are the editable English character defaults. The speaker tab uses Dr. Brown and Dr. White. Dream is the editable ship default. See speakers.json for the working speaker list.
+Julio and Caro are the editable English character defaults. The speaker tab uses Dr. Brown and Dr. White. Dream is the editable ship default. See speakers.json for the working speaker list.

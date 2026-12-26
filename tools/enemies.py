@@ -36,8 +36,8 @@ Thanatos|Dhaos|Dhaos|Elrane|Rutee|Reala|Chester|Farah
 Keele|Pony|Klyte|Zelos|Sheena|Shizel|Claus|Philia
 Keele|Harold|Raine|Kratos|Genis|Mimic (M)|Mimic (F)|Mimic (M)
 Mimic (F)|Valkyrie|Celsius|Bruiser|Chelsea|Garr|Presea|Ras
-Chat|Regal|Yggdrasil|Barbatos|Frio|Caro|HRX-2|Cress
-Stahn|Reid|Kyle|Lloyd|Lilith|Frio|Caro|Judas
+Chat|Regal|Yggdrasil|Barbatos|Julio|Caro|HRX-2|Cress
+Stahn|Reid|Kyle|Lloyd|Lilith|Julio|Caro|Judas
 Mint|Yggdrasil|Shizel|Leon
 """
 NAMES = [name for line in NAMES.split("\n") if line for name in line.split("|")]

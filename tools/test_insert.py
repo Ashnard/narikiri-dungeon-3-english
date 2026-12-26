@@ -361,7 +361,7 @@ class SpeakerTests(unittest.TestCase):
         self.assertEqual(label(0xec7ce0), "Dr. Brown")
         self.assertEqual(label(0xec7ce8), "???")
         for offset in (0x741dc4, 0x741dd0):
-            self.assertEqual(label(offset), "Frio")
+            self.assertEqual(label(offset), "Julio")
             self.assertEqual(label(offset+4), "Caro")
         self.assertEqual(label(0xc7c68), "Evil ")
         for site in speakers.SYSTEM_NAMES:

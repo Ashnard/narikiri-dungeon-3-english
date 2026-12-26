@@ -289,7 +289,7 @@ def controls(text):
 
 
 def fits(text, latin):
-    sample = text.replace("%s","Chosen's Robe").replace("%d","99").replace("@B","Frio").replace("@G","Caro")
+    sample = text.replace("%s","Chosen's Robe").replace("%d","99").replace("@B","Julio").replace("@G","Caro")
     sample = re.sub(r"%(0t|l|k)","",sample)
     lines = sample.split("\n")
     return len(lines)<=2 and max(vwf.measure(line,latin) for line in lines)<=216

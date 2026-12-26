@@ -15,3 +15,5 @@ Mission hints on the deployment page are the one addition to the original text. 
 Jokes about the girls' chests are kept but toned down to "figure" or "curvy", since several of the characters are minors.
 
 The ships are the @D I (the first, stolen in the opening) and the @D II, always with Roman numerals.
+
+The default name of the hero フリオ is "Julio", chosen by the project owner. The girl stays "Caro".

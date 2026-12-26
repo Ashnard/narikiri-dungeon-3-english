@@ -1,7 +1,7 @@
 -- Jumps between the scenes of a mission from a saved field state.
 -- STEPS={{puts={{team,x,y},...},go={team,x,y}},...}: place teams, then order one to
 -- walk. Tiles are centres, so 5.5 is the middle of tile 5. go may be left out.
--- class={[party record]=id} changes a costume: record 39 is Frio (44 Mimic, 78 Thief),
+-- class={[party record]=id} changes a costume: record 39 is Julio (44 Mimic, 78 Thief),
 -- 40 is Caro (45 Mimic, 71 Scholar, 79 Thief). Ids follow CLASSES in tools/wardrobe.py.
 -- GONE={team,...} takes teams off the map. WEAKEN={[enemy id]=1} leaves them 1 HP.
 -- HOLD=n ends n more turns afterwards. Add briefing.lua to log the text.
