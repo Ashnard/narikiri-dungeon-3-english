@@ -39,6 +39,7 @@ def main():
     with zipfile.ZipFile(archive,"w",zipfile.ZIP_DEFLATED) as z:
         z.write(patch,patch.name)
         z.writestr("README.md",packed)
+        z.write(ROOT/"CHANGELOG.md","CHANGELOG.md")
         z.write(ROOT/"LICENSE","LICENSE")
     with zipfile.ZipFile(archive) as z:
         if bps.apply(source,z.read(patch.name))!=built:

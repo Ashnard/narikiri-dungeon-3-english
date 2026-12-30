@@ -2,11 +2,28 @@
 
 An unofficial English patch for **Tales of the World: Narikiri Dungeon 3** (Game Boy Advance, Namco, 2005). The story, missions, town talk, legends, menus, items, artes, monsters and title screen are all in English.
 
-**Made with AI:** the translation, code and redrawn graphics are the work of Anthropic's Claude under human direction, and nobody who reads Japanese has reviewed them.
+**Made with AI:** Anthropic's Claude produced the original translation, code and redrawn graphics under human direction. OpenAI's Codex reviewed and revised the English against the Japanese script for v1.3. The translation still awaits review by a Japanese-speaking human.
 
 **[Download](https://github.com/Ashnard/narikiri-dungeon-3-english/releases)** | [How to patch](#how-to-patch) | [Known limits](#known-limits) | [Report a problem](https://github.com/Ashnard/narikiri-dungeon-3-english/issues)
 
+## What's new in v1.4-beta.1
+
+The enemy data window and Monster Book now show icons for all eight elements. In battle, look for the attack element beside **Atk**, resistances beside **Res** and weaknesses beside **Weak**. The Monster Book uses larger versions of the same symbols. Enemy stats and damage calculations are unchanged.
+
+| Element | Symbol | Element | Symbol |
+|---|---|---|---|
+| Origin | Diamond-shaped crystal | Earth | Mountain peaks |
+| Dark | Crescent and star | Aqua | Water drop |
+| Light | Sun | Wind | Gust |
+| Thunder | Lightning bolt | Fire | Flame |
+
+For this beta, please report any hard-to-read icons, especially when several appear together. Include the enemy name, screen and a screenshot if possible. See the [changelog](CHANGELOG.md) for earlier changes.
+
 ## Screenshots
+
+![Element icons in the enemy data window on the left and the Monster Book on the right](docs/screenshots/elements.png)
+
+These emulator captures use temporary test attributes to show all eight symbols together. The patch keeps each enemy's original attributes.
 
 | Japanese | English |
 |:-:|:-:|
@@ -22,13 +39,13 @@ An unofficial English patch for **Tales of the World: Narikiri Dungeon 3** (Game
 
 You need your own clean dump of the Japanese game (`B3TJ`). No ROM is included.
 
-| | Japanese game | Patched game (v1.2) |
+| | Japanese game | Patched game (v1.4-beta.1) |
 |---|---|---|
 | Size | 16,777,216 bytes | 16,777,216 bytes |
-| CRC32 | `1867CCEF` | `C01E7864` |
-| SHA-1 | `263B5BA40B1E0AFBC2C23F478CC83F794846A47F` | `E30F1898EEDC01B73C8516CC5B06B26833C9DB8A` |
+| CRC32 | `1867CCEF` | `DC11FC31` |
+| SHA-1 | `263B5BA40B1E0AFBC2C23F478CC83F794846A47F` | `27CE6F37B1BF69235F12E5E89A3B73764C244384` |
 
-1. Download the zip from the [Releases page](https://github.com/Ashnard/narikiri-dungeon-3-english/releases) and unpack it.
+1. Unpack the v1.4-beta.1 ZIP. Start from the clean Japanese game even if you have an earlier English version.
 2. Apply the `.bps` file to your dump with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in a browser) or [Floating IPS](https://github.com/Alcaro/Flips).
 3. Play the new `.gba` file in an emulator and start a new game. Saves from the Japanese version have not been tested, and its savestates will not work.
 
@@ -40,7 +57,7 @@ On 11 missions you have not cleared yet, the help line for Teams or Outfit has a
 
 - Nobody has played the whole game in English in one go. The first five missions were played normally, and the start of the sixth. The later missions, Druaga's Tower and the ending were run in the game with scripts that weakened enemies, moved teams and skipped some steps.
 - It was tested in the Mesen emulator only, not on real hardware.
-- Some battle names are shortened to fit, and a few obscure monster names are guesses.
+- Some battle and menu names are shortened to fit. Some terms have no confirmed official English spelling.
 
 Found a problem? Please [open an issue](https://github.com/Ashnard/narikiri-dungeon-3-english/issues) with a screenshot and the name of the mission or menu.
 
@@ -52,7 +69,7 @@ You need Python 3.11 or newer, armips v0.11.0 at `tools/armips/armips.exe` and t
     python -X utf8 tools/test_insert.py    # run the tests
     python -X utf8 tools/release.py        # write the release files to release/
 
-The build writes the game to `build/` under its full title and version, such as `Tales of the World - Narikiri Dungeon 3 (Eng) (v1.2).gba`. The version is set in `tools/version.py`.
+The build writes the game to `build/` under its full title and version, such as `Tales of the World - Narikiri Dungeon 3 (Eng) (v1.4-beta.1).gba`. The version is set in `tools/version.py`.
 
 Dialogue is in `english.json`, names and terms in `glossary.md`, and technical notes in `docs/`.
 

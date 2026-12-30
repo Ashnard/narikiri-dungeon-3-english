@@ -1,6 +1,8 @@
 # Mission menus and altar
 
-Build SHA-1 `e30f1898eedc01b73c8516cc5b06b26833c9db8a`. The base ROM is unchanged. The rebuilt BPS reproduces the 16 MiB English build byte for byte.
+Beta v1.4-beta.1 has SHA-1 `27ce6f37b1bf69235f12e5e89a3b73764c244384`. The base ROM is unchanged. The rebuilt BPS reproduces the 16 MiB English build byte for byte.
+
+The [element comparison](screenshots/elements.png) shows both windows in Mesen at 2×. Temporary emulator overrides populated both rows for this capture only. Normal captures show Elrane with Light under Atk and WoodsWorm with seven weaknesses. The [graphics notes](re/text.md#element-icons) describe the two formats.
 
 The settings rows, controller mapping, minimap, suspend and party text are in tools/settings.py. The item, cooking, formation and tactics patch in tools/mission_menu.py covers 49 item records and 22 recipes. Mesen samples in work/qa include ch1cfg4, art1, itemsc, cookc, statusa, lineupc and tacticsc. The first recipe and missing ingredient prompt were checked. Later recipes, rare items and successful cooking still need visual review.
 
@@ -16,9 +18,9 @@ The Change and Inspect tabs, help lines, confirmation and already-equipped messa
 - Mission names on the mission list and deployment screen are graphics, drawn by tools/mission_names.py. "Encounter Ruins" uses a narrower n to fit.
 - Battle quotes for every playable character, at the start of a fight and on defeat. The tables at 0xDD5438 and 0xDD5870 are indexed by speaker number.
 - Messages for treasure, gald, traps, confusion and defeated teams. tools/speakers.py sends six name lookups to the English compact names. The withdrawal message was seen in play. The turn limit is 30 turns in some later missions and 60 on each floor of Druaga's Tower. Its message was checked in a temporary debug ROM. The first mission has no limit. The trap menu was seen in missions 14 and 26. The other trap messages have not been seen on screen.
-- Battle names for all 212 enemy records in tools/enemies.py, nine letters at most. Several Japanese names are obscure, so Owfish, Laukamar, Carvadile, Salorisa, Spirium and ProseHare are guesses. The enemy data window marks elements with O D L T E A W F (Origin, Dark, Light, Thunder, Earth, Aqua, Wind, Fire).
+- Battle names for all 212 enemy records in tools/enemies.py, nine letters at most. The Eternia pass identified Owlfish, Lakamar, Carvadole, Fungus, Spirillum and Pink Hopper. The nine-cell label PinkHoppr expands in the monster book. The enemy data window uses the icons in tools/elements.py (Origin, Dark, Light, Thunder, Earth, Aqua, Wind, Fire).
 - Battle text: artes.txt holds 345 attacks (number, battle name, description, short menu name) and tools/wardrobe.py the other 44. tools/battle.py adds the announcements, boss taunts, drum songs, fighter names and the four ring menu labels, and centers the message box for English widths. It also makes the arte window always break the line after a description, which it skipped at 36 bytes. Every battle name and message was read in the real message box. The ring menu, the widest descriptions and short names, "NoMagic" and a won and a lost fight were checked in a fight. The other descriptions have width checks only.
-- Library and teams: monsters.txt holds the 156 monster book entries. tools/library.py inserts them with the 34 team titles, 18 team bonuses, two late prompts and the names used when a team is thanked. Every entry, title and bonus was read in its own window, except the title "Lens Hunt", which was changed later. The library's element discs now use the same letters as the enemy window. The costume list, its stat page and the hero list have no Japanese text left.
+- Library and teams: monsters.txt holds the 156 monster book entries. tools/library.py inserts them with the 34 team titles, 18 team bonuses, two late prompts and the names used when a team is thanked. Every entry, title and bonus was read in its own window, except the title "Lens Hunt", which was changed later. The library's element discs now use separate 16×16 pixel art in tools/elements.py, with the original colored rims. The costume list, its stat page and the hero list have no Japanese text left.
 - Legend and tablet pages (Info menu) are dialogue strings at 0x1B4A50 to 0x1B99E0, with titles at 0x1BE1A4. The title list reserves six pixels per byte, so tools/check.py pads each title to 16 bytes. Only the two legends and two tablets open on the third day were read on screen.
 - Title menu choices: New Game, Continue and Resume (suspend save). New Game and Resume were checked in Mesen, and Resume loads the suspended mission. With a save, New Game and Continue are shown together. Continue was checked from a cold boot with a save made in the test town.
 - The opening lab and bedtime scenes use relocated text, so the detail once cut to fit the original slots is restored.
@@ -47,7 +49,7 @@ Run `python -X utf8 tools/check.py`, `python -X utf8 tools/test_insert.py` and `
 - Name entry again refuses the name of an existing character, as the original does. tools/speakers.py points the name check at full-width names.
 - The enhance, buy and sell lists of the Costume Shop keep the costume mark after ten-letter names (tools/shop_items.py).
 - Playtests by agents covered a cold boot with every town menu, the first mission with a retreat, the second up to its hall, battles, doors, a chest, a lever and a defeat in the fifth, and the start of the sixth, in English and without freezes. Two defeats in the first mission were staged by lowering HP.
-- Known limits: "Dr.Brown" has no space in the INFO box, some shop names are shortened, Colette's name can touch an enemy's on the battle HP bar, and element letters run together in the enemy window.
+- Known limits: "Dr.Brown" has no space in the INFO box, some shop names are shortened and Colette's name can touch an enemy's on the battle HP bar.
 - Not seen in play: "Fight?", rocks, keys, and most defeat quotes. They have width checks only.
 
 ## Mission hints
@@ -91,6 +93,10 @@ tools/lua/stage.lua does this for any mission from a saved field state. It place
 ## Previous checks
 
 The opening uses four English map captions, variable-width dialogue and 94 speaker records. The Latin keyboard opens first. Julio, Caro and Dream are editable defaults. The 12-cell speaker tab was stress-tested with Masked Woman. Previous checks are in work/qa/opening, work/qa/vwf, work/qa/speakers and work/qa/cycle. All 15 town labels were inspected in work/qa/town-labels.png.
+
+## Script review
+
+Reviewed all 4,959 english.json entries against the original, including the recurring town labels checked by character and destination. The pass revised 330 entries. The local comparison is in work/lineaudit/review.html. The dialogue viewer rendered those revisions in isolation on 354 pages in work/qa/lineaudit. The mission 5 replay in work/qa/lineaudit-device checked the active character substitution. These captures do not exercise every branch or replace checks of specialized menus. The opening and ruins cold boots, 50 insertion tests and seven chapter replays passed for ROM SHA-1 c956946cd4ece189c2af3a2a0885e106068d633d.
 
 ## Remaining work
 

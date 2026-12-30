@@ -110,9 +110,9 @@ def artes():
 # compact names of the 37 heroes and the 36 costumes.
 FIGHTERS = 0x1000e4
 HEROES, OTHERS = range(1,38), (*range(38,44),*range(80,96))
-SHORT = {"Yggdrasil": "Yggdrasl", "Evil Julio": "Julio", "Evil Caro": "Caro",
+SHORT = {"Yggdrasill": "Yggdrasl", "Evil Julio": "Julio", "Evil Caro": "Caro",
          "Wada Katsu": "WadaKatsu"}
-NAMED = {"ミラルド": "Mirald", "アミィ": "Ami", "コスモス": "Cosmos", "ギル": "Gil",
+NAMED = {"ミラルド": "Mirald", "アミィ": "Ami", "コスモス": "KOS-MOS", "ギル": "Gil",
          "カイ": "Ki", "和田どん": "Wada Don", "和田かつ": "Wada Katsu", "ドルアーガ": "Druaga",
          "敵フリオ": "Evil Julio", "敵キャロ": "Evil Caro"}
 

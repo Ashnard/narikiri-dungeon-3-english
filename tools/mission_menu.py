@@ -49,7 +49,7 @@ for name in "Bread Pasta Rice Meat Lettuce Cabbage Egg Tomato Onion Potato Milk 
 REWARDS = {
     56: ("Deck Brush","A brush for scrubbing decks.\nCostume base for Stahn."),
     66: ("Rasheans Cloth","Traditional Rasheans fabric.\nCostume base for Farah."),
-    79: ("World of One","A wooden cup-and-ball toy.\nCostume base for Genis."),
+    79: ("World of One","A wooden kendama (cup-and-ball toy).\nCostume base for Genis."),
     80: ("Chosen's Robe","The robes of Sylvarant's Chosen.\nCostume base for Colette."),
 }
 

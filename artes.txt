@@ -65,7 +65,7 @@
 77|Crazy Comet|Call countless comets down on foes.
 79|Divine Saber|Strike with four bolts of judgment.
 80|Embrace End|Drop a coffin of ice on the enemy.
-81|E. Finality|Drop a giant sword from the heavens.
+81|Eternal Finality|Drop a giant sword from the heavens.|E. Finality
 82|Evil Sphere|Open a dark space that harms foes.
 83|Execution|Strike from above and below.
 84|Fearful Storm|Raise a storm of ruinous power.|FearfulStorm
@@ -73,7 +73,7 @@
 86|Ground Dasher|Attack with the force of broken earth.|GroundDasher
 87|Healing Stream|Greatly heal allies in the magic circle.|Heal Stream
 88|Healing Wind|Heal allies in the magic circle.
-90|I. Judgment|Strike with lightning and a sword.
+90|Indignation Judgment|Strike with lightning and a sword.|I. Judgment
 91|Judgment|Rain judgment on the whole area.
 92|Summon: Earth|The spirit Gnome attacks.|Smn. Earth
 93|Summon: Light|The spirit Luna attacks.|Smn. Light
@@ -123,7 +123,7 @@
 139|Cleansing Chi|Cure poison and weakness.|CleansingChi
 140|Phantom|Lower enemy accuracy for a while.
 141|Go-Go Samba|Attack with musical notes.
-142|Stun Fang|A Demon Fang that stuns.
+142|Fierce Demon Fang|A Demon Fang that stuns.|Fierce Fang
 143|Heaven's Roar|Fire a shot charged with lightning.|Heaven'sRoar
 145|Fierce Shot|Fire a piercing shot at the target.
 146|Power Stance|Raise attack for a while.
@@ -273,7 +273,7 @@
 316|Lotus Stream|Fire a ball of pressurized water.
 317|Burst Seal|Hurl a foe back with a sticking seal.
 318|Power Seal|May lower a foe's defense for a while.
-319|Flying Seal|A Power Seal that is thrown.
+319|Power Seal Pinion|Throw a seal that may lower defense.|Power Seal P
 320|Life Seal|Drain an enemy's HP to restore yours.
 321|Ice Fan|Fire a fan of five water arrows.
 322|Falling Flash|Launch with a spin, then thrust.|FallingFlash
@@ -306,7 +306,7 @@
 350|Deluxe Bomber|Roll a bomb that makes a huge blast.|DeluxeBomber
 351|Skunk Finger|A poison attack with feeling in its fist.
 352|Lion Kick|Many kicks powered by bare feet.
-353|Hopping Jababa|Bounce and crush foes over and over.|HopingJababa
+353|Hopping Jababa|Bounce and crush foes over and over.|Hop. Jababa
 354|Bungee Jababa|Leap high and crash down on a foe.|BungeeJababa
 355|Dolly-Go-Round|Attack while spinning forward.|DollyGoRound
 356|Shield Strike|Thrust the shield for a shock wave.|ShieldStrike
@@ -331,7 +331,7 @@
 375|Fatal Dance|Strike with countless slashes.
 376|Genocide Braver|Fire a blast of evil energy.|GenocideBrav
 377|Taiko Master|A: Don  B: Ka  Once per battle.
-378|Boar, Deer, Moon|Throw flower cards from afar.|Flower Cards
+378|Boar, Deer, Butterfly|Throw flower cards from afar.|Flower Cards
 379|Water Yo-Yo|A skilled combo in the festival spirit.
 380|Risky Bet|Roll the dice and trust your luck.
 381|Apple Gel 100G|Restore 30％ of an ally's HP for gald.|AppleGel100G

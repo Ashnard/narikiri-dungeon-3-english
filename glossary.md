@@ -16,6 +16,15 @@ Use English name order without honorifics. Keep full names in dialogue.
 | シャル | Chal |
 | バイバ | Baiba |
 | ガルド | gald |
+| 自由軍シルエシカ | Shileska Freedom Army |
+| プローズヘア | Pink Hopper (PinkHoppr in battle) |
+| レオノアじしょ | Leonoa Encyclopedia (Leonoa Encyc. in inventory, Leonoa in shops) |
+| コルレーンのつぼ | Colain's Pot (Colain Pot in shops) |
+| アミィ | Ami |
+| コスモス | KOS-MOS |
+| デリスエンブレム | Derris Emblem |
+| ユグドラシル | Yggdrasill (Yggdrasil in nine cells, Yggdrasl in eight) |
+| 晶霊術 | Craymel Artes |
 | たびだちのカギ | Departure Key |
 | きぼうのカギ | Hope Key |
 | いにしえのカギ | Ancient Key |
@@ -88,9 +97,14 @@ Use English name order without honorifics. Keep full names in dialogue.
 | まほうきんし | NoMagic (battle status) |
 | 剛雷剣 | Thunder Rend |
 | エラーラ | Elara |
-| ドワーフの誓い第１１番 | Dwarven Vow number eleven, "Lying is the first step to thievery!" |
+| ドワーフの誓い第１１番 | Dwarven Vow number eleven, "Lying is the first step on the path to thievery!" |
 | ペッタンコ・ギャルズ | Flatty Gals |
-| ドエニスの花 | Doenis flower |
+| ドエニスの花 | Donies flower |
+| ミアキスを胸に | Miacis to our hearts! |
+| ケン玉 | kendama |
+| ちぬられたおの | Bloody Axe |
+| きせきのペンダント | Miracle Pendant |
+| ＢＣロッド / ＲＣロッド | Blue Crystal Rod / Red Crystal Rod (BC Rod / RC Rod in inventory) |
 | なりきりショップ | Costume Shop |
 | 来夢来人 | the Limelight |
 | さくら食堂 | Sakura Diner |

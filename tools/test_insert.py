@@ -268,7 +268,18 @@ class TownMenuTests(unittest.TestCase):
             self.assertEqual(out[pos:out.index(0,pos)].decode("ascii"), name)
             self.assertLessEqual(len(name), 9)
             self.assertEqual(out[ref+4:ref+enemies.SIZE], self.src[ref+4:ref+enemies.SIZE])
-        self.assertEqual(len(set(enemies.LETTERS)), 8)
+        self.assertEqual(struct.unpack_from("<8H",out,enemies.ELEMENTS), tuple(range(128,136)))
+        old,new = (opening.unpack(data[enemies.TILES:enemies.TILES_END],0x3c00)
+                   for data in (self.src,out))
+        self.assertEqual(old[:187*64]+old[195*64:], new[:187*64]+new[195*64:])
+        self.assertEqual(len(set(enemies.ICONS.values())), 8)
+        for tile,rows in enumerate(enemies.ICONS.values(),187):
+            self.assertEqual(len(rows),7)
+            for y,row in enumerate(rows):
+                self.assertEqual(len(row),7)
+                start = tile*64+y*8
+                self.assertEqual(new[start:start+7],bytes(map(enemies.BATTLE_COLORS.__getitem__,row)))
+            self.assertEqual(new[tile*64+56:tile*64+64],b"\xa1"*8)
 
     def test_mission_end_messages(self):
         """Result messages with the longest place name, and the failure scenes."""
@@ -597,10 +608,27 @@ class LibraryTests(unittest.TestCase):
     def test_element_discs(self):
         archive = menu_labels.ARCHIVE
         before,after = (struct.unpack_from(f"<{menu_labels.ENTRIES}I",rom,archive+4) for rom in (self.src,self.rom))
-        for letter,start,*_ in menu_labels.DISCS:
+        tiles = opening.unpack(self.rom[enemies.TILES:enemies.TILES_END],0x3c00)
+        order = ("Origin","Dark","Light","Thunder","Earth","Aqua","Wind","Fire")
+        self.assertCountEqual(order, [entry[0] for entry in menu_labels.DISCS])
+        self.assertCountEqual(order, menu_labels.BOOK_ICONS)
+        self.assertEqual(len(set(menu_labels.BOOK_ICONS.values())), 8)
+        for element,start,end,light,mid,shadow in menu_labels.DISCS:
             pos = archive+after[before.index(start-archive)]
             old,new = (menu_labels.unpack(rom[at:at+1024],512) for rom,at in ((self.src,start),(self.rom,pos)))
-            with self.subTest(element=letter):
+            with self.subTest(element=element):
+                base = (187+order.index(element))*64
+                for y in range(8):
+                    self.assertEqual(tiles[base+8*y+7],0xa1)
+                art = menu_labels.BOOK_ICONS[element]
+                self.assertEqual(len(art),16)
+                palette = {".":light, "+":mid, "#":shadow}
+                for y,row in enumerate(art,4):
+                    self.assertEqual(len(row),16)
+                    for x,symbol in enumerate(row,4):
+                        index = (y//8*4+x//8)*32+y%8*4+x%8//2
+                        pixel = new[index] >> (4*(x%2)) & 15
+                        self.assertEqual(pixel, palette[symbol])
                 self.assertNotEqual(old, new)
                 # The shape is the same, so the sprite covers the same pixels.
                 self.assertEqual([(b&15>0,b>>4>0) for b in old], [(b&15>0,b>>4>0) for b in new])

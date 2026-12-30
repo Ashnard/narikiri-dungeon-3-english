@@ -23,3 +23,12 @@ The attack table at 0x741DC8 has 391 records of 20 bytes: menu name, battle name
 The monster book table at 0x1BE848 has 156 records of eight bytes: the picture's position, then the text address. 0x080CE12C draws the text in the two-line message window. Team titles are listed from 0x743CFC and bonuses from 0x743CB0, both in windows of nine cells. The 58 team records at 0x10D1D0 pick them, with the title number at +10 and the bonus at +12. 0x080CC5BC picks an element disc, which is a sprite in the archive at 0xF1D734. Scene 469 gets its name from 0x080C50D0. The treasure and objective quotes at 0xDD55A0 and 0xDD5708 are unused placeholders.
 
 Some lines are printed by several calls to 0x08001660. Each call starts on a new 12-pixel cell and wipes the end of the piece before it. tools/joins.py merges the item name and count (0x080CC756 and 0x080CC8D2) and the arte name and cost (0x080CC67A) into one call. The arte line at 0x080CA590 keeps its separate calls, so its pieces end in at least 12 blank pixels.
+
+## Element icons
+
+Keep the order in `tools/elements.py` aligned with the game's bit positions. From bit 0 to bit 7 these are Origin, Dark, Light, Thunder, Earth, Aqua, Wind and Fire.
+
+- **Enemy data.** The original codes 0x80–0x87 at 0x7C1926 select cells 0x1A4–0x1AB through the table at 0x7C1938. Background 440 maps those cells to tiles 0xBB–0xC2. `tools/enemies.py` replaces only those eight 8bpp tiles in the decompressed sheet, then repacks the sheet at 0xD86384. Each 7×7 design leaves one column and one row blank. The colors use the existing background palette.
+- **Monster Book.** `tools/menu_labels.py` maps each element by name to its sprite and palette. The archive order differs from battle order. The 16×16 designs sit at (4,4) inside the original 24-pixel discs. Preserve the rim and transparency. If a compressed sprite outgrows its slot, the builder updates its archive pointer.
+
+To check a build, run `tools/check.py` and `tools/test_insert.py`, then compare the two screens with [the Mesen captures](../screenshots/elements.png). The comparison puts Origin through Thunder under resistance and Earth through Fire under weakness. These groupings are for display testing only.

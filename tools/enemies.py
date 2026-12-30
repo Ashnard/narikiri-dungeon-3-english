@@ -4,33 +4,36 @@
 room for nine eight-pixel letters. The enemy data window marks each element
 with one cell, originally a kanji."""
 import struct
+from elements import BATTLE_COLORS, ICONS
+from opening import pack, unpack
 
 BASE, SIZE = 0x1021ac, 0x38
 POOL, POOL_END = 0xfe0000, 0xfe1000
 WIDTH = 9
-# Origin, Dark, Light, Thunder, Earth, Aqua, Wind, Fire
-ELEMENTS, LETTERS = 0x7c1926, b"ODLTEAWF"
+ELEMENTS = 0x7c1926
+# Background 440, archive entries 282 (8bpp tiles) and 284 (tile map).
+TILES, TILES_END, MAP = 0xd86384, 0xd882a8, 0xd882e8 + 4
 WEAK = 0x16a18
 NAMES = """
-None|Night Fly|K. Bear|Eggbear|Grizzly|KillerBee|T. Needle|Hornet
-S.Carrier|Death|MegaDeath|Fire Bird|Phoenix|Gallows|Sea Spin|Owfish
+None|Night Fly|K. Bear|Egg Bear|Grizzly|KillerBee|T. Needle|Hornet
+S.Carrier|Death|MegaDeath|Firebird|Phoenix|Gallows|Seaspin|Owlfish
 NightFlyr|FireFlyer|Bullfrog|G. Spider|Tarantula|Aranea|Poltergst|Buffalo
 F. Horns|IronGolem|M. Golem|Harpy|F. Magic|B. Keeper|Rock Hawk|Wood Hawk
-Fieldhawk|Hopper|Fire Bug|DeadlyBug|Slime|Orc Jelly|P. Knight|Manticore
+Fieldhawk|Hopper|Firebug|DeadlyBug|Slime|Orc Jelly|P. Knight|Manticore
 Garou|Medusa|Lamia|Troll|Ogre|BeastOgre|Sea Slug|B. Sucker
-B. Snatch|Ice Tiger|Scorpion|N. Shell|Starfish|SuperStar|Tallman|Laukamar
-Poas|WillOWisp|NightRaid|Dire Wolf|Hellhound|Wyvern|Drake|Hell Kite
-R. Sickle|AirSlicer|Carvadile|Skeleton|Dgn Tooth|S.Servant|Swift Bun|Seahorse
+B. Snatch|Ice Tiger|Scorpion|N. Shell|Starfish|SuperStar|Tallman|Lakamar
+Poas|WillOWisp|NightRaid|Direwolf|Hellhound|Wyvern|Drake|Hellkite
+R. Sickle|AirSlicer|Carvadole|Skeleton|Dgn Tooth|S.Servant|Rapid Rbt|Seahorse
 S.Lobster|Kraken|Ghoul|Undead|Wight|Archer|G.Shooter|A.Shooter
 E.Shooter|Yoichi|Macho|E.Puncher|God Hand|Grappler|Fist King|Battler
 G.Battler|A.Battler|F.Battler|R.Battler|Soldier|E. Guard|Hvy Guard|DarkGuard
 Lt. Guard|Witch|RockWitch|AquaWitch|Lt. Witch|F. Witch|Wizard|Wind Mage
 Necro|FlameMage|Lt. Mage|Fake|Pandora|Tamatebox|F. Sword|AquaSword
 RockSword|WindSword|T. Sword|DarkSword|Lt. Sword|L. Sword|P. Toad|B. Knight
-ProseHare|F. Dragon|Triton|Aqua Spin|Evil Star|Venom|Kick Frog|King Frog
+PinkHoppr|F. Dragon|Triton|Aqua Spin|Evil Star|Venom|Kick Frog|King Frog
 RScissors|R.Pudding|Spirit|Octoslime|Br. Golem|Red Roper|AC Roper|Blu Roper
-Grn Roper|Culprit|Criminal|Wood Worm|Trop Worm|Mt. Worm|Bigfoot|Myconid
-Minicoid|Salorisa|Spirium|Sorcerer|Sage|Druid|Bandit|Rogue
+Grn Roper|Culprit|Criminal|WoodsWorm|Trop Worm|Mountworm|Bigfoot|Myconid
+Minicoid|Fungus|Spirillum|Sorcerer|Sage|Druid|Bandit|Rogue
 Looter|Murderer|Jababa|Druaga|Elrane|Barbatos|Lloyd|Colette
 Thanatos|Dhaos|Dhaos|Elrane|Rutee|Reala|Chester|Farah
 Keele|Pony|Klyte|Zelos|Sheena|Shizel|Claus|Philia
@@ -67,7 +70,20 @@ def patch(src):
     out[POOL:POOL+len(pool)] = pool
     if struct.unpack_from("<8H",src,ELEMENTS)!=tuple(range(0x80,0x88)):
         raise ValueError("Unexpected element symbols")
-    struct.pack_into("<8H",out,ELEMENTS,*LETTERS)
+    # Keep codes 80..87. The text renderer maps them through the halfword
+    # table at 7c1938 to map cells 1a4..1ab, then to tiles bb..c2.
+    tiles = bytearray(unpack(src[TILES:TILES_END], 0x3c00))
+    for code, rows in enumerate(ICONS.values(), 0x80):
+        cell = struct.unpack_from("<H", src, 0x7c1938 + 2*code)[0]
+        tile = src[MAP+cell]
+        if cell != code+0x124 or tile != code+0x3b:
+            raise ValueError("Unexpected enemy element tile")
+        tiles[tile*64:(tile+1)*64] = bytes(
+            BATTLE_COLORS[pixel] for row in (*rows, ".......") for pixel in row+".")
+    block = pack(tiles)
+    if len(block) > TILES_END-TILES or unpack(block,len(tiles)) != tiles:
+        raise ValueError(f"Enemy tile compression failed ({len(block)} bytes)")
+    out[TILES:TILES_END] = block.ljust(TILES_END-TILES, b"\0")
     # "Weak:" is a cell longer than the original label. Start its list at cell 6.
     if src[WEAK:WEAK+2]!=b"\x05\x20":
         raise ValueError("Unexpected weakness column")

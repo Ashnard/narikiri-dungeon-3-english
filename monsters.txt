@@ -34,7 +34,7 @@
 123|A floating fish that lives near water.|Uses a spin attack.
 122|A power of the waterside. Its|tail strikes pin foes down.
 121|At home in cold places.|Attacks by blowing bubbles.
-120|A ferocious rabbit.|Attacks with powerful legs.
+120|The Pink Hopper is a fierce rabbit.|Attacks with powerful legs.
 119|An undead monster.|A stronger kind of skeleton.
 118|A large frog.|Its attacks can poison.
 117|A magic sword with a soul.|It thirsts for blood.

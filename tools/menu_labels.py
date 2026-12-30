@@ -4,6 +4,7 @@ The sheet at SHEET is archive entry 0 (table at 0xF1D734). Entries 1 to 34 are
 the LZ77 tile maps that place these cells, so every label stays in its slot."""
 import struct
 from map_labels import FONT
+from elements import BOOK_ICONS
 from opening import pack, unpack
 from vwf import measure
 from wardrobe import lettering
@@ -80,18 +81,20 @@ STRIPS = (
 )
 # Titles of the condition windows: 64x32 sprites with text in the top half.
 TITLES = (("Victory",0xf292b8,0xf294e0), ("Defeat",0xf294e0,0xf29708))
-# Element discs in the library: letter, block, fill, ink, halo. These are the
-# letters the enemy window uses (tools/enemies.py).
+# Element discs in the library: element, block, light, midtone, shadow.
 DISCS = (
-    ("F",0xf27ed0,0xf27fe8,13,10,14), ("A",0xf27fe8,0xf28108,6,3,4),
-    ("E",0xf28108,0xf28218,1,3,2), ("W",0xf28218,0xf2832c,10,7,9),
-    ("T",0xf28448,0xf2854c,7,4,5), ("L",0xf2854c,0xf28664,8,9,11),
-    ("D",0xf28664,0xf2877c,15,6,8), ("O",0xf28b74,0xf28c7c,15,6,8),
+    ("Fire",0xf27ed0,0xf27fe8,13,11,14), ("Aqua",0xf27fe8,0xf28108,6,3,4),
+    ("Earth",0xf28108,0xf28218,1,2,3), ("Wind",0xf28218,0xf2832c,10,9,7),
+    ("Thunder",0xf28448,0xf2854c,7,8,5), ("Light",0xf2854c,0xf28664,8,9,11),
+    ("Dark",0xf28664,0xf2877c,15,6,8), ("Origin",0xf28b74,0xf28c7c,15,6,8),
 )
 
 
-def disc(data, letter, fill, ink, halo):
-    """Clear a 24-pixel disc in a 32x32 sprite and draw a double-size letter."""
+def disc(data, element, light, mid, shadow):
+    """Draw a 16px emblem inside the original 24px disc and rim."""
+    palette = {".":light, "+":mid, "#":shadow}
+    art = BOOK_ICONS[element]
+    background = art[0][0]
     def at(x,y):
         return (y//8*4+x//8)*32+y%8*4+x%8//2, x%2*4
     pixels = {}
@@ -101,13 +104,8 @@ def disc(data, letter, fill, ink, halo):
         for x in row:
             near = ((x-1,y),(x+1,y),(x,y-1),(x,y+1))
             if all(0<=i<24 and 0<=j<24 and data[at(i,j)[0]]>>at(i,j)[1]&15 for i,j in near):
-                pixels[x,y] = fill
-    rows = [int(n,16) for n in FONT[letter]]
-    width = max(rows).bit_length()
-    dots = {((23-2*width)//2+2*x+i,5+2*y+j) for y,row in enumerate(rows) for x in range(width)
-            if row & 1<<(width-1-x) for i in (0,1) for j in (0,1)}
-    pixels.update(((x+i,y+j),halo) for x,y in dots for i in (-1,0,1) for j in (-1,0,1))
-    pixels.update(dict.fromkeys(dots,ink))
+                symbol = art[y-4][x-4] if 4<=x<20 and 4<=y<20 else background
+                pixels[x,y] = palette[symbol]
     out = bytearray(data)
     for (x,y),color in pixels.items():
         pos,shift = at(x,y)
@@ -142,8 +140,8 @@ def sprites(src, rom, latin):
             left += width
     for text,start,end in TITLES:
         store(start,end,bytes(lettering(text,64,16,1,5,latin,align=1))+bytes(512))
-    for letter,start,end,*colors in DISCS:
-        store(start,end,disc(unpack(src[start:end],512),letter,*colors))
+    for element,start,end,*colors in DISCS:
+        store(start,end,disc(unpack(src[start:end],512),element,*colors))
 
 
 def tab_background(cells, rows):
